@@ -2,6 +2,11 @@
 
 This teacher map supports New World Coding Academy's Python Art Lessons course. It organizes the lesson scripts into a suggested sequence of 21 class sessions. The session numbers show the teaching order, not a deadline or a promise that every lesson will fit in one class. The lesson plans aim for 45-60 minutes, but actual pacing depends on students' experience, setup time, questions, and how much they choose to customize.
 
+Website: [tothenewworld.com](https://tothenewworld.com/)
+
+Questions? [Contact New World Coding Academy](https://tothenewworld.com/about/).
+For program details, visit [our Programs page](https://tothenewworld.com/programs/).
+
 ## Age and Level Guide
 
 - **Level 1: Starter, suggested ages 9+**. No prior Python experience is needed, but students should be ready to type short commands and follow written steps. Scratch experience can help; an 8-year-old may enjoy these lessons with support.

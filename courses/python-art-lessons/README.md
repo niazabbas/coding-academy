@@ -2,6 +2,11 @@
 
 Python Art Lessons is part of New World Coding Academy's curriculum. These materials support academy classes using Turtle graphics to help students explore programming by drawing pictures and making games. They are also shared publicly for learners and educators who may find them useful.
 
+Website: [tothenewworld.com](https://tothenewworld.com/)
+
+Questions? [Contact New World Coding Academy](https://tothenewworld.com/about/).
+For program details, visit [our Programs page](https://tothenewworld.com/programs/).
+
 The course is designed mainly for academy students around **ages 9–12** who are ready to try text-based Python. For many 8-year-olds, Scratch is a gentler first step: its visual blocks let students learn sequencing, loops, events, and game ideas before they also need to type Python syntax. An 8-year-old who has Scratch experience and adult support may still enjoy these lessons.
 
 ## Choose a Level
