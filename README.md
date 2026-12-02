@@ -1,2 +1,2 @@
 # coding-academy
-Courses, projects, and teaching resources from New World Coding Academy, covering a range of ages, experience levels, and programming topics.
+Curriculum, projects, and teaching resources developed for use in New World Coding Academy classes. These materials are shared publicly for learners and educators who may find them useful.

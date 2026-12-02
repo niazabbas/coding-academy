@@ -1,6 +1,6 @@
 # Teacher Course Map
 
-This map organizes the current Python Art Lessons scripts into a suggested sequence of 21 class sessions. The session numbers show the teaching order, not a deadline or a promise that every lesson will fit in one class. The lesson plans aim for 45-60 minutes, but actual pacing depends on students' experience, setup time, questions, and how much they choose to customize.
+This teacher map supports New World Coding Academy's Python Art Lessons course. It organizes the lesson scripts into a suggested sequence of 21 class sessions. The session numbers show the teaching order, not a deadline or a promise that every lesson will fit in one class. The lesson plans aim for 45-60 minutes, but actual pacing depends on students' experience, setup time, questions, and how much they choose to customize.
 
 ## Age and Level Guide
 
@@ -12,7 +12,7 @@ The age ranges overlap and are recommendations, not requirements. Use confidence
 
 ## Pacing
 
-For a group of about eight students, use one session per lesson as a starting estimate. Many Starter lessons can fit in one 45-60 minute class when students follow the prepared script and make a small change. Builder and Challenge lessons may take more than one class, especially when students are learning several new ideas, debugging, or creating their own extensions. It is fine to pause and continue a lesson next time; understanding and exploration matter more than keeping to the session numbers.
+For a group of about eight students, we will use one session per lesson as a starting estimate. We expect many Starter lessons to fit in one 45-60 minute class when students follow the prepared script and make a small change. We may spend more than one class on Builder and Challenge lessons, especially when students are learning several new ideas, debugging, or creating their own extensions. When needed, we will continue a lesson in the next class; understanding and exploration matter more than keeping to the session numbers.
 
 ## Suggested Sequence
 
@@ -42,15 +42,15 @@ For a group of about eight students, use one session per lesson as a starting es
 
 ## A Simple Lesson Rhythm
 
-1. **Predict:** Ask what students think a command or changed value will do.
-2. **Run:** Let them observe the result before explaining every detail.
-3. **Explore:** Change one value at a time and compare outcomes.
-4. **Create:** Invite them to remix a block, picture, or game rule.
-5. **Explain:** Ask students to describe what changed and why.
+1. **Predict:** We ask students what they think a command or changed value will do.
+2. **Run:** We let students observe the result before explaining every detail.
+3. **Explore:** We have students change one value at a time and compare outcomes.
+4. **Create:** We invite students to remix a block, picture, or game rule.
+5. **Explain:** We ask students to describe what changed and why.
 
 ## Preparation Notes
 
-- Run each script in the same editor and computer setup students will use. Turtle support varies, especially in browser-based and Raspberry editors.
-- Mouse and keyboard lessons require the editor to pass those events to the Turtle window.
-- Recursion and timer-driven animation are advanced ideas; demonstrate them in small steps and let students explore the visible behavior before studying every implementation detail.
-- The scripts include lesson-specific teacher notes. This map is the overview; use the notes in each script to plan the individual session.
+- Before class, we run each script in the same editor and computer setup students will use. Turtle support varies, especially in browser-based and Raspberry editors.
+- For mouse and keyboard lessons, we check that the editor passes those events to the Turtle window.
+- For recursion and timer-driven animation, we introduce the ideas in small steps and let students explore the visible behavior before studying every implementation detail.
+- The scripts include lesson-specific teacher notes. We use this map as the overview and consult the notes in each script when planning a session.
