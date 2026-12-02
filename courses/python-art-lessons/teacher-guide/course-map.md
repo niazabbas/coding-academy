@@ -1,6 +1,6 @@
 # Teacher Course Map
 
-This map organizes the current Python Art Lessons scripts into a suggested 21-week path. A week is a planning suggestion, not a deadline: spend more time on a concept when students need it, or combine short lessons when they are ready.
+This map organizes the current Python Art Lessons scripts into a suggested sequence of 21 class sessions. The session numbers show the teaching order, not a deadline or a promise that every lesson will fit in one class. The lesson plans aim for 45-60 minutes, but actual pacing depends on students' experience, setup time, questions, and how much they choose to customize.
 
 ## Age and Level Guide
 
@@ -10,9 +10,13 @@ This map organizes the current Python Art Lessons scripts into a suggested 21-we
 
 The age ranges overlap and are recommendations, not requirements. Use confidence, reading level, typing comfort, prior coding experience, and interest to decide where each student should begin. Students do not need to be a certain age to try a level. For many 8-year-olds, Scratch is a more accessible first experience before moving to text-based Python.
 
+## Pacing
+
+For a group of about eight students, use one session per lesson as a starting estimate. Many Starter lessons can fit in one 45-60 minute class when students follow the prepared script and make a small change. Builder and Challenge lessons may take more than one class, especially when students are learning several new ideas, debugging, or creating their own extensions. It is fine to pause and continue a lesson next time; understanding and exploration matter more than keeping to the session numbers.
+
 ## Suggested Sequence
 
-| Week | Level | Lesson | Main ideas | Teaching focus |
+| Session | Level | Lesson | Main ideas | Teaching focus |
 |---:|---|---|---|---|
 | 1 | Starter | [First Turtle Drawing](../lessons/Level-1-Starter/1.1_turtle-first-drawing.py) | Commands, variables, colors, movement | Follow commands in order; change size and color values. |
 | 2 | Starter | [Traffic Light](../lessons/Level-1-Starter/1.2_turtle-traffic-light.py) | Coordinates, variables, circles | Explore how x/y positions move objects and how size changes a drawing. |
